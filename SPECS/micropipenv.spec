@@ -1,7 +1,7 @@
 %bcond_with check
 
 Name:           micropipenv
-Version:        1.0.0
+Version:        1.0.2
 Release:        1%{?dist}
 Summary:        A simple wrapper around pip to support Pipenv and Poetry files
 
@@ -65,6 +65,10 @@ sed -i 's/_PIP_BIN = os.getenv("MICROPIPENV_PIP_BIN", "pip")/_PIP_BIN = os.geten
 %{python3_sitelib}/%{name}-%{version}-py*.egg-info/
 
 %changelog
+* Fri Dec 11 2020 Lumír Balhar <lbalhar@redhat.com> - 1.0.2-1
+- Update to 1.0.2 to fix tests
+Resolves: rhbz#1849096
+
 * Mon Nov 02 2020 Tomas Orsava <torsava@redhat.com> - 1.0.0-1
 - Update to 1.0.0
 - Resolves: rhbz#1849096
